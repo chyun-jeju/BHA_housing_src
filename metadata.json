@@ -1,0 +1,8 @@
+{
+  "name": "BHA 사택관리",
+  "description": "BHA Housing Management MVP for tracking facility maintenance requests with role-based access.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
